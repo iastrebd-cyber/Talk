@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Talk",
+    "slug": "talk",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "scheme": "talk",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#4F46E5"
+    },
+    "ios": {
+      "bundleIdentifier": "com.talkschool.app",
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "com.talkschool.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#4F46E5"
+      }
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-font",
+      "expo-splash-screen"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Native
+ios/
+android/
+
+# macOS
+.DS_Store
+
+# EAS
+.eas/
+
+# Local tooling
+.claude/settings.local.json
