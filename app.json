@@ -7,18 +7,21 @@
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "scheme": "talk",
+    "icon": "./assets/icon.png",
     "splash": {
       "resizeMode": "contain",
-      "backgroundColor": "#4F46E5"
+      "backgroundColor": "#12159A"
     },
     "ios": {
       "bundleIdentifier": "com.talkschool.app",
-      "supportsTablet": false
+      "supportsTablet": false,
+      "buildNumber": "1"
     },
     "android": {
       "package": "com.talkschool.app",
       "adaptiveIcon": {
-        "backgroundColor": "#4F46E5"
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#12159A"
       }
     },
     "plugins": [
